@@ -8,6 +8,24 @@ Later releases extend the application to manage the full journey from postcode d
 
 [National Coverage](https://missing-middle-command-centre.auraofintelligence.workers.dev/coverage) maps the 2021 ABS population baseline and lets the Webmaster compare and save postcode catchments before selecting project sites. [Read the data and planning method](docs/NATIONAL-COVERAGE.md).
 
+## National coverage: current controls
+
+The reference layer uses 2,641 mapped 2021 ABS Postal Areas containing 25,369,823 people, compared with the published national Census total of 25,422,788. Postal Areas are not every Australia Post delivery code. Keep leading zeroes and unknown matches visible.
+
+- National overview: zoom, pan, fit, jurisdiction filter, postcode/prefix search, reversible register sorting and CSV export.
+- 10,000 and over: larger areas only, largest first.
+- Smaller areas: below 10,000, smallest first, with scale/exact cutoff to zero.
+- Catchment comparison: select and compare multiple areas; count each code once. A small postcode need not have a separate rack.
+- Saved catchments: authorised Webmaster edits, deduplicated combined footprint and signed revision history. The isolated demo uses public reference data without live saved catchments.
+
+The model defaults to 30 million people and one rack equivalent per 10,000 residents (3,000 nationally). Fractional equivalents and unallocated Census coverage remain visible; this is a planning scenario, not an allocation or installation commitment.
+
+## Current release and remaining gates
+
+The [28 November build status](docs/BUILD-STATUS.md) records nine desks, 16 tools, project-scoped manager/auditor grants, read-only Webmaster previews and an isolated demo with two projects and 18 worked records. The owner has confirmed sign-in. Password setup, per-account three-attempt window and local validation are documented there. Additional account enrolment and grant administration UI, private file storage, procurement/payment integrations, advanced editorial workflows, co-op transfer acknowledgement and automatic deployment remain pending as of that status record.
+
+The current Worker/D1 implementation is not evidence that all planned R2 and integration services are active. Keep the deployed workspace and demo separate; do not recreate resources or broaden permissions during a documentation change.
+
 ## Read the plan
 
 - [Command-centre plan](docs/COMMAND-CENTRE-PLAN.md): project lifecycle, familiar desks, roles, data model, privacy boundary, CMS and implementation releases.
@@ -23,7 +41,7 @@ Later releases extend the application to manage the full journey from postcode d
 - UPS contractors receive installation-only work packages, with limited site access and an agreed end.
 - Reuse familiar desks, return navigation, visible summaries, revisions, signatures and monthly media planning from the reference systems.
 - Owner/Webmaster permissions cover all operational areas. Role preview is read-only and preserves the actual actor. Demonstrations use separate fictional data.
-- Project data uses scoped server-side permissions, relational D1 records and private R2 files.
+- Project records use scoped server-side permissions and relational D1. Private R2 file storage is planned, not a completed service.
 - Public media is an approved, versioned projection of selected fields and permissioned evidence.
 
 ## Source visibility and runtime privacy
@@ -35,6 +53,9 @@ The deployed workspace requires a workspace password. Use [Set up your password]
 Run `node --test` with Node 24 or later for the source checks. See [build status](docs/BUILD-STATUS.md) for the current release and outstanding work.
 
 ## Connections
+
+[Missing Middle Financing](https://github.com/auraofintelligence/missing-middle-financing): separate financial and agreement-planning workbench. Do not automatically import scenario inputs as approved project commitments.
+
 
 [Company source](https://github.com/auraofintelligence/missing-middle-infrastructure)  
 [ready SET Co-op](https://ready-setco.auraofintelligence.workers.dev/index.html)  
