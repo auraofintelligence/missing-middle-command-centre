@@ -8,6 +8,12 @@ Later releases extend the application to manage the full journey from postcode d
 
 [National Coverage](https://missing-middle-command-centre.auraofintelligence.workers.dev/coverage) maps the 2021 ABS population baseline and lets the Webmaster compare and save postcode catchments before selecting project sites. [Read the data and planning method](docs/NATIONAL-COVERAGE.md).
 
+## Role in Aura of Intelligence
+
+This is the project-delivery and operating-readiness component of **[Aura of Intelligence](https://auraofintelligence.github.io/)**, Luke Nathan Hayes's single master system for Joyful Responsible Abundance. This public repository documents the application behind a private workspace for postcode catchment planning, candidate hosts, site briefs, funding, supplier work and local co-op readiness. Project-scoped records and signed revisions connect the delivery stages. The separately isolated fictional demo shows the workflow without exposing real operational records.
+
+[Explore the fictional demo](https://missing-middle-command-centre-demo.auraofintelligence.workers.dev/) · [Explore the master system's project map](https://auraofintelligence.github.io/project-atlas/)
+
 ## National coverage: current controls
 
 The reference layer uses 2,641 mapped 2021 ABS Postal Areas containing 25,369,823 people, compared with the published national Census total of 25,422,788. Postal Areas are not every Australia Post delivery code. Keep leading zeroes and unknown matches visible.
